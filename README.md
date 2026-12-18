@@ -42,6 +42,7 @@ The table below is auto-generated and updated by LeetHub v2 on every new accepte
 | [0239-sliding-window-maximum](https://github.com/shwetaptl/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0252-meeting-rooms](https://github.com/shwetaptl/leetcode-solutions/tree/master/0252-meeting-rooms) |
 | [0253-meeting-rooms-ii](https://github.com/shwetaptl/leetcode-solutions/tree/master/0253-meeting-rooms-ii) |
+| [0268-missing-number](https://github.com/shwetaptl/leetcode-solutions/tree/master/0268-missing-number) |
 | [0286-walls-and-gates](https://github.com/shwetaptl/leetcode-solutions/tree/master/0286-walls-and-gates) |
 | [0322-coin-change](https://github.com/shwetaptl/leetcode-solutions/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/shwetaptl/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -62,6 +63,7 @@ The table below is auto-generated and updated by LeetHub v2 on every new accepte
 | [0133-clone-graph](https://github.com/shwetaptl/leetcode-solutions/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/shwetaptl/leetcode-solutions/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/shwetaptl/leetcode-solutions/tree/master/0146-lru-cache) |
+| [0268-missing-number](https://github.com/shwetaptl/leetcode-solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/shwetaptl/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0359-logger-rate-limiter](https://github.com/shwetaptl/leetcode-solutions/tree/master/0359-logger-rate-limiter) |
 | [0387-first-unique-character-in-a-string](https://github.com/shwetaptl/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
@@ -78,6 +80,7 @@ The table below is auto-generated and updated by LeetHub v2 on every new accepte
 | ------- |
 | [0002-add-two-numbers](https://github.com/shwetaptl/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/shwetaptl/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0268-missing-number](https://github.com/shwetaptl/leetcode-solutions/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
@@ -196,6 +199,7 @@ The table below is auto-generated and updated by LeetHub v2 on every new accepte
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/shwetaptl/leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shwetaptl/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/shwetaptl/leetcode-solutions/tree/master/0268-missing-number) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shwetaptl/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Lifting
 |  |
@@ -287,6 +291,7 @@ The table below is auto-generated and updated by LeetHub v2 on every new accepte
 | [0136-single-number](https://github.com/shwetaptl/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/shwetaptl/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/shwetaptl/leetcode-solutions/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/shwetaptl/leetcode-solutions/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -311,6 +316,7 @@ The table below is auto-generated and updated by LeetHub v2 on every new accepte
 | [0215-kth-largest-element-in-an-array](https://github.com/shwetaptl/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0252-meeting-rooms](https://github.com/shwetaptl/leetcode-solutions/tree/master/0252-meeting-rooms) |
 | [0253-meeting-rooms-ii](https://github.com/shwetaptl/leetcode-solutions/tree/master/0253-meeting-rooms-ii) |
+| [0268-missing-number](https://github.com/shwetaptl/leetcode-solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/shwetaptl/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Quicksort
 |  |
